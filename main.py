@@ -1,5 +1,6 @@
 import requests 
 from datetime import datetime
+import csv 
 
 url = "https://economia.awesomeapi.com.br/last/USD-BRL"
 resposta = requests.get(url)
@@ -17,3 +18,7 @@ else:
 data_hora = datetime.now()
 data_formada = data_hora.strftime("%d/%m/%y %H:%M:%S")
 print(numero, data_formada)
+
+with open("historico_dolar.csv", mode="a", newline="", encoding="utf-8") as arquivo:
+    escritor = csv.writer(arquivo)
+    escritor.writerow([data_formada, numero])
