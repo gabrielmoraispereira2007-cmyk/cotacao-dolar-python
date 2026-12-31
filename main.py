@@ -1,2 +1,7 @@
-dados_dolar = { 'nome': 'Dólar/Real', 'valor': 5.80 }
-print(dados_dolar['valor'])
+import requests 
+
+url = "https://economia.awesomeapi.com.br/last/USD-BRL"
+resposta = requests.get(url)
+
+dados = resposta.json()
+print(dados)
