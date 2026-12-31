@@ -1,2 +1,2 @@
-# Projeto: Monitoramento de Cotação do Dólar (USD-BRL)
-# Status: Em desenvolvimento
+dados_dolar = { 'nome': 'Dólar/Real', 'valor': 5.80 }
+print(dados_dolar['valor'])
